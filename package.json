@@ -36,6 +36,14 @@
     "slideshow"
   ],
   "author": "Prince Will",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jackywang1301/kindle-frame-controller-dsh.git"
+  },
+  "homepage": "https://github.com/jackywang1301/kindle-frame-controller-dsh#readme",
+  "bugs": {
+    "url": "https://github.com/jackywang1301/kindle-frame-controller-dsh/issues"
+  },
   "engines": {
     "node": ">=20"
   },
