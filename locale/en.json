@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Kindle frame controller",
+    "description": "Drive a jailbroken Kindle e-ink device as a rotating frame: push content, change interval and order, build data-driven info panels, and archive a work ledger. Ships the full skill with its render server, KUAL extension, SSH scripts, and layout templates.",
+    "detail": "docs/DETAIL.md"
+  }
+}
