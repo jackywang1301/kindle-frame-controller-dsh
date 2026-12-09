@@ -19,8 +19,9 @@ A DSH bundle that ships the **Kindle frame controller** skill: a jailbroken Kind
 | SSH 直刷 | USBNetwork + `scp` + `eips -f -g`，不依赖 KUAL |
 | 信息面板 | 数据层 `frame_data.json` + 四页渲染器（月历待办 / 新闻 / 天气+今日待办 / 周程） |
 | 工作台账 | `worklog.py` → `工作台账.csv`，幂等记录任务状态 |
+| 工作日门禁 | `is_workday.py` 判周末/法定节假日/调休上班日，非工作日跳过更新与记账 |
 
-包内含：`render_server.py`、`render_pages.py`、`worklog.py`、`csv_to_xlsx.py`、`gen_demo.py`、`frame_data.json`、KUAL 扩展（含 SSH 诊断版）、`ssh/` 脚本、USBNetwork 安装包，以及 `references/layout-templates.md`、`references/troubleshooting.md`。
+包内含：`render_server.py`、`render_pages.py`、`worklog.py`、`is_workday.py`、`csv_to_xlsx.py`、`gen_demo.py`、`frame_data.json`、KUAL 扩展（含 SSH 诊断版）、`ssh/` 脚本、USBNetwork 安装包，以及 `references/layout-templates.md`、`references/troubleshooting.md`。
 
 技能正文在查找时从 `skills/kindle-frame-controller/SKILL.md` 读取，资源按相对路径解析，因此包内这份就是唯一真源。
 
@@ -37,7 +38,7 @@ dsh plugin --profile web add github:<owner>/kindle-frame-controller-dsh
 # 锁定 commit 更稳妥
 dsh plugin --profile web add github:<owner>/kindle-frame-controller-dsh#<sha>
 # 或本地打包后装
-pnpm pack && dsh plugin --profile web add ./kindle-frame-controller-dsh-1.0.0.tgz
+pnpm pack && dsh plugin --profile web add ./kindle-frame-controller-dsh-1.1.0.tgz
 ```
 
 装好后新开会话即可看到技能；已开会话沿用启动时的版本。
